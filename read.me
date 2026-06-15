@@ -1,0 +1,41 @@
+Set Up 
+You will need to update sender email and app password with your own sender email and app password as the app password is used for my personal email address.
+
+Search for:
+SENDER_EMAIL = "lauradavies138@gmail.com"   # Replace with an gmail account I will be deleting this as I used my personal email to complete this
+APP_PASSWORD = 
+
+Required Packages: 
+- customtkinter → pip install customtkinter
+- Pillow (for PIL.Image) → pip install pillow
+- requests → pip install requests
+- CTkTable → pip install CTkTable
+- CTkMessagebox → pip install CTkMessagebox
+- python-dateutil (for dateutil.relativedelta) → pip install python-dateutil
+- openpyxl → pip install openpyxl
+- reportlab → pip install reportlab
+- matplotlib → pip install matplotlib
+- firebase-admin → pip install firebase-admin
+- pytest → pip install pytest
+
+
+Admin Access 
+username: admin@gmail.com
+password: admin1234
+
+if the admin account gets deleted just add a new admin account called admin@gmail.com
+
+Test Access
+username: test@gmail.com
+password: test1234
+
+Or you can just register an account
+
+To bypass the otp popup use the code 12345 if you want to test if it works you will need to add in an email address you have access to the mailbox with to put in the code.
+
+
+
+To run integration test 
+python -m pytest -v tests/test_integration_firestore.py
+To run unit tests 
+python -m pytest -v tests/unit_test.py
